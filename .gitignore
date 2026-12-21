@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+
+# VS Code extension files
+.github/modernize/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
